@@ -22,7 +22,6 @@ const FALLBACK_SUBJECTS = [
 ]
 
 const FALLBACK_QUICK_LINKS = [
-  { href: "/#membership", label: "Membership tiers" },
   { href: "/privacy#rights", label: "Data subject rights (GDPR)" },
 ]
 

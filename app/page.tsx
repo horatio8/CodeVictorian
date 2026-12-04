@@ -1,7 +1,8 @@
 import NewsletterForm from "@/components/NewsletterForm"
 
-// Europe First — single-page community site. Newsletter sign-up leads;
-// membership tiers follow. Content carried over from the former Code
+// Europe First — single-page community site. Newsletter sign-up leads.
+// Dec 2026: membership tiers (Whop) removed at the client's request.
+// Content carried over from the former Code
 // Victorian /member and /join pages.
 
 const PRINCIPLES = [
@@ -20,37 +21,6 @@ const EXPECTATIONS = [
 
 const NOT_EXPECTED =
   "Agreement on every point. Residence in Europe. A particular faith. A particular politics. Membership is a civil one — conversation, not consensus."
-
-const TIERS = [
-  {
-    roman: "I.",
-    name: "CV Europe First",
-    price: "€9.99",
-    priceWas: "€14.99",
-    period: "p/m",
-    ctaLabel: "Join the Revival",
-    ctaHref: "https://whop.com/joined/code-victorian-ffbd/products/europe-first-tier-1/",
-    features: [
-      "Your entire contribution supports the Code Victorian Foundation",
-      "Full access to the Europe First Discord group chats",
-      "Connect with Matthias and other nationalist activists",
-      "Expand your network with like-minded people across the West",
-    ],
-  },
-  {
-    roman: "II.",
-    name: "CV Europe First Lifelong Access",
-    price: "€499.99",
-    priceWas: "€749.99",
-    period: "One-time",
-    ctaLabel: "Join the Revival",
-    ctaHref: "https://whop.com/joined/code-victorian-ffbd/products/europe-first-lifelong-access/",
-    features: [
-      "Everything included as a regular Founding Member for the rest of your life",
-      "A Private Video Conversation with Matthias to thank you and discuss anything of interest to you",
-    ],
-  },
-]
 
 export default function EuropeFirstHome() {
   return (
@@ -80,11 +50,8 @@ export default function EuropeFirstHome() {
                 countries. New York to Paris, Sydney to Athens.
               </p>
               <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
-                <a href="#membership" className="btn-primary w-full sm:w-auto">
-                  Join the Community <span className="font-serif">→</span>
-                </a>
-                <a href="#newsletter" className="btn-secondary w-full sm:w-auto">
-                  Join the Newsletter
+                <a href="#newsletter" className="btn-primary w-full sm:w-auto">
+                  Join the Newsletter <span className="font-serif">→</span>
                 </a>
               </div>
             </div>
@@ -138,48 +105,6 @@ export default function EuropeFirstHome() {
         </div>
       </section>
 
-      {/* Membership tiers */}
-      <section id="membership" className="section-padding scroll-mt-20 bg-ivory border-y border-gold-400/20">
-        <div className="mx-auto max-w-7xl">
-          <div className="sec-num">
-            <span className="num">N<sup>o</sup>. II</span>
-            <span className="line" />
-            <span className="label">The Tiers</span>
-          </div>
-          <div className="text-center">
-            <span className="eyebrow eyebrow-both">Choose Your Level</span>
-            <h2 className="mt-6 font-serif text-4xl font-medium sm:text-5xl">
-              Membership <span className="italic font-normal text-gold-400">Tiers</span>
-            </h2>
-          </div>
-          <div className="mx-auto mt-16 grid max-w-5xl gap-6 sm:grid-cols-2">
-            {TIERS.map((tier) => (
-              <div key={tier.name} className="relative flex flex-col border border-gold-400/25 bg-cream p-10">
-                <div className="font-serif text-4xl italic leading-none text-gold-400">{tier.roman}</div>
-                <span className="eyebrow mt-6">Tier {tier.roman.replace(".", "")}</span>
-                <h3 className="mt-4 font-serif text-3xl font-medium">{tier.name}</h3>
-                <div className="mt-3 flex flex-wrap items-baseline gap-2">
-                  <span className="font-serif text-4xl italic font-normal text-gold-400">{tier.price}</span>
-                  <span className="font-serif text-2xl italic font-normal text-gold-400/40 line-through">{tier.priceWas}</span>
-                  <span className="font-mono text-[0.6875rem] uppercase tracking-[0.2em] text-navy-800/60">{tier.period}</span>
-                </div>
-                <ul className="mt-8 flex-1 space-y-0 border-y border-gold-400/20">
-                  {tier.features.map((f) => (
-                    <li key={f} className="flex items-start gap-3 border-b border-gold-400/15 py-3 font-lede text-sm text-navy-800/75 last:border-b-0">
-                      <span className="text-gold-400">✦</span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <a href={tier.ctaHref} target="_blank" rel="noopener noreferrer" className="btn-primary mt-10 w-full">
-                  {tier.ctaLabel} <span className="font-serif">→</span>
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Expectations */}
       <section className="section-padding bg-cream">
         <div className="mx-auto max-w-5xl">
@@ -218,14 +143,11 @@ export default function EuropeFirstHome() {
             Take your <span className="italic font-normal text-gold-400">place</span>.
           </h2>
           <p className="lede mx-auto mt-6 max-w-xl">
-            Become a member today, or sign up for the newsletter.
+            Sign up for the newsletter.
           </p>
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <a href="#membership" className="btn-primary">
-              Join the Community <span className="font-serif">→</span>
-            </a>
-            <a href="#newsletter" className="btn-secondary">
-              Join the Newsletter
+            <a href="#newsletter" className="btn-primary">
+              Join the Newsletter <span className="font-serif">→</span>
             </a>
           </div>
         </div>
