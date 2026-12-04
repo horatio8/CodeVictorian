@@ -106,9 +106,6 @@ export default function NewsletterForm({
           <p className="mt-2 text-sm text-white/65">
             You&rsquo;re on the list. Look out for our next dispatch in your inbox.
           </p>
-          <a href="#membership" className="btn-primary mt-7 w-full">
-            See Membership <span className="font-serif">→</span>
-          </a>
         </>
       ) : (
         <>

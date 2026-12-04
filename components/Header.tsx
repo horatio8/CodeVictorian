@@ -17,7 +17,6 @@ type NavLink = {
 const navLinks: NavLink[] = [
   { href: "/", label: "Home" },
   { href: "/#principles", label: "Principles" },
-  { href: "/#membership", label: "Membership" },
   { href: "/contact", label: "Contact" },
 ]
 
@@ -130,7 +129,7 @@ export default function Header() {
           {/* Desktop CTA */}
           <div className="hidden items-center gap-3 lg:flex">
             <Link
-              href="/#membership"
+              href="/#newsletter"
               className="btn-primary"
               style={{ padding: "10px 20px", fontSize: "10px", fontWeight: 700 }}
             >
@@ -202,11 +201,11 @@ export default function Header() {
           )}
           <div className="mt-6 flex flex-col items-center gap-3">
             <Link
-              href="/#membership"
+              href="/#newsletter"
               className="btn-primary"
               onClick={() => setMobileOpen(false)}
             >
-              Join Europe First
+              Join the Newsletter
             </Link>
           </div>
         </nav>

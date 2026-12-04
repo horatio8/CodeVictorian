@@ -58,8 +58,8 @@ export default function ContactForm({ subjects }: { subjects: string[] }) {
           Your message has been received. We typically respond within two
           business days.
         </p>
-        <Link href="/#membership" className="btn-primary mt-7 w-full">
-          See Membership <span className="font-serif">→</span>
+        <Link href="/" className="btn-primary mt-7 w-full">
+          Return Home <span className="font-serif">→</span>
         </Link>
       </div>
     )
