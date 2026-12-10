@@ -1,14 +1,11 @@
 import type { Metadata } from "next"
 import "./globals.css"
-import SiteChrome from "@/components/SiteChrome"
 
 export const metadata: Metadata = {
-  title: {
-    default: "Europe First — The Community",
-    template: "%s | Europe First",
-  },
-  description:
-    "Europe First is a community of Europeans at home and abroad, organising in person and online. Members in twenty-four countries.",
+  // Site is offline behind a holding page — keep it out of search engines.
+  title: "Europe First",
+  description: "Europe First",
+  robots: { index: false, follow: false },
   metadataBase: new URL("https://europefirst.vercel.app"),
   openGraph: {
     type: "website",
@@ -41,7 +38,7 @@ export default function RootLayout({
         data-theme="navy"
         data-display="playfair"
       >
-        <SiteChrome>{children}</SiteChrome>
+        {children}
       </body>
     </html>
   )
