@@ -1,16 +1,11 @@
 import type { Metadata } from "next"
 import "./globals.css"
-import SiteChrome from "@/components/SiteChrome"
-import ClarityTracking from "@/components/ClarityTracking"
-import ManyChat from "@/components/ManyChat"
 
 export const metadata: Metadata = {
-  title: {
-    default: "Code Victorian — Europe to remain European",
-    template: "%s | Code Victorian",
-  },
-  description:
-    "A cultural society dedicated to preserving European heritage, culture, and identity.",
+  // Site is offline behind a logo-only holding page; keep it out of search.
+  title: "Code Victorian",
+  description: "Code Victorian",
+  robots: { index: false, follow: false },
   metadataBase: new URL("https://codevictorian.com"),
   openGraph: {
     type: "website",
@@ -43,9 +38,7 @@ export default function RootLayout({
         data-theme="navy"
         data-display="playfair"
       >
-        <SiteChrome>{children}</SiteChrome>
-        <ClarityTracking />
-        <ManyChat />
+        {children}
       </body>
     </html>
   )
