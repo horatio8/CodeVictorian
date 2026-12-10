@@ -10,7 +10,6 @@ export default function Holding() {
         <h1 className="mt-8 font-serif text-5xl font-medium text-white sm:text-6xl">
           <span className="italic font-normal text-gold-400">Europe</span> First
         </h1>
-        <p className="lede mx-auto mt-6 max-w-md">Coming soon.</p>
       </div>
     </main>
   )
